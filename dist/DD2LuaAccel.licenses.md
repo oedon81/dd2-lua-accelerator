@@ -1,6 +1,6 @@
 # Third party code
 
-Both are compiled into `DD2LuaAccel.dll`. It is also linked with the runtime libraries of GCC (GPL with the GCC Runtime Library Exception) and mingw-w64.
+Both are compiled into `DD2LuaAccel.dll` and `DD2LuaBoost.dll`. The DLLs are also linked with the runtime libraries of GCC (GPL with the GCC Runtime Library Exception) and mingw-w64.
 
 ```
 Lua 5.4.3
